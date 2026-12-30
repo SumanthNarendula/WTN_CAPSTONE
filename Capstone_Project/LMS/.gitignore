@@ -1,0 +1,34 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+.mvn/
+backend/uploads/
+uploads/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+dist/
+.vite/
+*.local
+
+# Env & Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs & Temp
+*.log
+logs/
+tmp/
+coverage/
